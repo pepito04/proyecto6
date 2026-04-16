@@ -1,0 +1,220 @@
+<mxfile host="65bd71144e">
+    <diagram id="chatbot-restaurante-italiano" name="Chatbot Restaurante Italiano">
+        <mxGraphModel dx="1334" dy="993" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="3000" pageHeight="2000" math="0" shadow="1">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;🍕 CHATBOT INTELIGENTE PARA RESTAURANTE ITALIANO&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Arquitectura RAG (Retrieval-Augmented Generation) para resolver dudas sobre productos, carta, precios y más&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="-30" width="1400" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="&lt;b&gt;FASE 1: INTERFAZ DE USUARIO&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="55" width="200" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="&lt;b&gt;👤 CLIENTE&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Usuario del restaurante&lt;br&gt;que tiene una duda&lt;/font&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#6C3483;strokeColor=#4A235A;fontColor=#4A235A;fontSize=11;shadow=1;labelPosition=center;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="120" width="40" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="&lt;b&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;📱 Canales de Entrada&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2C3E50;fontColor=#FFFFFF;strokeColor=#1B2631;shadow=1;fontSize=12;strokeWidth=2;arcSize=15;labelBorderColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="100" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" style="rounded=1;strokeColor=#6C3483;strokeWidth=2;" parent="1" source="10" target="20" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="&lt;font style=&quot;font-size: 10px; color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;🌐 Website del restaurante&lt;br&gt;(widget de chat embebido)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#34495E;fontColor=#FFFFFF;strokeColor=#2C3E50;shadow=1;fontSize=10;strokeWidth=1;labelBorderColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="170" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="html=1;shadow=0;strokeColor=#2C3E50;strokeWidth=1;labelBorderColor=none;fontColor=#FFFFFF;" parent="1" source="20" target="22" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" value="&lt;font style=&quot;font-size: 10px; color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;💬 WhatsApp Business&lt;br&gt;(API de WhatsApp Cloud&lt;font&gt;)&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#34495E;fontColor=light-dark(#ffffff, #ededed);strokeColor=#2C3E50;shadow=1;fontSize=10;strokeWidth=1;labelBorderColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="220" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="" style="html=1;shadow=0;strokeColor=#2C3E50;strokeWidth=1;labelBorderColor=none;fontColor=#FFFFFF;" parent="1" source="20" target="24" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" value="&lt;font style=&quot;font-size: 10px; color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;📸 Instagram / Facebook&lt;br&gt;(Messenger API)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#34495E;fontColor=#FFFFFF;strokeColor=#2C3E50;shadow=1;fontSize=10;strokeWidth=1;labelBorderColor=none;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="270" width="180" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="" style="html=1;shadow=0;strokeColor=#2C3E50;strokeWidth=1;labelBorderColor=none;fontColor=#FFFFFF;" parent="1" source="20" target="26" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="&lt;b&gt;💬 Pregunta del Cliente&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;«¿Tenéis pizza sin gluten?»&lt;/i&gt;&lt;br&gt;&lt;i&gt;«¿Cuánto cuesta la Pasta Carbonara?»&lt;/i&gt;&lt;br&gt;&lt;i&gt;«¿Qué ingredientes tiene el Tiramisú?»&lt;/i&gt;&lt;/font&gt;" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;size=30;position=0.5;position2=0;base=20;fillColor=#F5B7B1;strokeColor=#E74C3C;shadow=1;fontSize=11;rounded=1;" parent="1" vertex="1">
+                    <mxGeometry x="-30" y="340" width="230" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="" style="html=1;shadow=0;strokeColor=#E74C3C;strokeWidth=1;dashed=1;" parent="1" source="10" target="30" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="&lt;b&gt;FASE 2: BACKEND Y ORQUESTACIÓN&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="470" y="55" width="230" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" value="&lt;b&gt;⚙️ API Backend&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b&gt;FastAPI&lt;/b&gt; (Python)&lt;br&gt;Recibe mensajes de todos&lt;br&gt;los canales y los procesa&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A5276;fontColor=#ECF0F1;strokeColor=#154360;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="100" width="200" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;HTTP/REST&lt;/font&gt;" style="rounded=1;strokeColor=#1A5276;strokeWidth=2;fontSize=10;" parent="1" source="20" target="40" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="&lt;b&gt;🔗 Orquestador&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b&gt;LangChain&lt;/b&gt;&lt;br&gt;Gestiona el flujo completo:&lt;br&gt;embedding → búsqueda →&lt;br&gt;prompt → generación&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8E44AD;fontColor=#FFFFFF;strokeColor=#6C3483;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="240" width="200" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" value="" style="rounded=1;strokeColor=#1A5276;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="40" target="50" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="60" value="&lt;b&gt;1️⃣ Embedding de la&lt;br&gt;Pregunta&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Modelo: &lt;b&gt;text-embedding-3-small&lt;/b&gt;&lt;br&gt;(OpenAI)&lt;br&gt;Convierte la pregunta del&lt;br&gt;usuario en un vector numérico&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E8449;fontColor=#FFFFFF;strokeColor=#196F3D;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="400" width="200" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="61" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Pregunta&lt;br&gt;en texto&lt;/font&gt;" style="rounded=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=10;" parent="1" source="50" target="60" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="&lt;b&gt;FASE 3: BASE DE CONOCIMIENTOS (Preparación Offline)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="55" width="360" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="70" value="&lt;b&gt;📂 Fuentes de Datos&lt;br&gt;del Restaurante&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D35400;fontColor=#FFFFFF;strokeColor=#A04000;shadow=1;fontSize=12;strokeWidth=2;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="870" y="100" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="71" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;🍕 &lt;b&gt;Carta del Restaurante&lt;/b&gt;&lt;br&gt;Pizzas, pastas, antipasti,&lt;br&gt;postres, bebidas con&lt;br&gt;ingredientes y alérgenos&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.25;fillColor=#FAD7A0;strokeColor=#E67E22;shadow=1;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="200" width="150" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="71e" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="70" target="71" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="72" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;💰 &lt;b&gt;Lista de Precios&lt;/b&gt;&lt;br&gt;Precios actualizados de&lt;br&gt;todos los platos, menús&lt;br&gt;del día y ofertas especiales&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.25;fillColor=#FAD7A0;strokeColor=#E67E22;shadow=1;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="920" y="200" width="150" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="72e" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="70" target="72" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="73" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;❓ &lt;b&gt;FAQ&lt;/b&gt;&lt;br&gt;Preguntas y respuestas&lt;br&gt;frecuentes: horarios,&lt;br&gt;reservas, aparcamiento,&lt;br&gt;opciones veganas...&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.25;fillColor=#FAD7A0;strokeColor=#E67E22;shadow=1;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1080" y="200" width="150" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="73e" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="70" target="73" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;🏠 &lt;b&gt;Info del Restaurante&lt;/b&gt;&lt;br&gt;Ubicación, horarios,&lt;br&gt;política de reservas,&lt;br&gt;eventos especiales&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.25;fillColor=#FAD7A0;strokeColor=#E67E22;shadow=1;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1240" y="200" width="150" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="74e" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="70" target="74" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="80" value="&lt;b&gt;✂️ Chunking&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;División de documentos&lt;br&gt;en fragmentos de ~500 tokens&lt;br&gt;con solapamiento de 50 tokens&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C0392B;fontColor=#FFFFFF;strokeColor=#922B21;shadow=1;fontSize=11;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="870" y="340" width="200" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="80e1" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="71" target="80" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="80e2" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="72" target="80" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="80e3" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="73" target="80" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="80e4" value="" style="strokeColor=#D35400;strokeWidth=1;" parent="1" source="74" target="80" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="85" value="&lt;b&gt;🔢 Embedding Offline&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Modelo: &lt;b&gt;text-embedding-3-small&lt;/b&gt;&lt;br&gt;Convierte cada chunk en&lt;br&gt;un vector de 1536 dimensiones&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E8449;fontColor=#FFFFFF;strokeColor=#196F3D;shadow=1;fontSize=11;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="870" y="470" width="200" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="85e" value="" style="strokeColor=#C0392B;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="80" target="85" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="90" value="&lt;font style=&quot;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;🗄️ Base de Datos Vectorial&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;ChromaDB&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; (o Pinecone/Supabase)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;Almacena vectores de todos los&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;fragmentos del restaurante&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;indexados para búsqueda&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;por similitud coseno&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#154360;fontColor=#ECF0F1;strokeColor=#0E2F44;shadow=1;fontSize=11;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="860" y="610" width="220" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="90e" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Vectores&lt;br&gt;almacenados&lt;/font&gt;" style="strokeColor=#1E8449;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;" parent="1" source="85" target="90" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="&lt;b&gt;FASE 4: RETRIEVAL (Búsqueda por Similitud)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="530" width="310" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="100" value="&lt;b&gt;2️⃣ Búsqueda por&lt;br&gt;Similitud Coseno&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Compara el vector de la pregunta&lt;br&gt;con los vectores almacenados.&lt;br&gt;Devuelve los &lt;b&gt;Top-K (3-5)&lt;/b&gt;&lt;br&gt;fragmentos más relevantes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2471A3;fontColor=#FFFFFF;strokeColor=#1A5276;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="570" width="210" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="100e1" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Vector de&lt;br&gt;la pregunta&lt;/font&gt;" style="rounded=1;strokeColor=#1E8449;strokeWidth=2;fontSize=9;" parent="1" source="60" target="100" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="100e2" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Búsqueda en&lt;br&gt;vectores&lt;/font&gt;" style="rounded=1;strokeColor=#154360;strokeWidth=2;fontSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitDs=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="90" target="100" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="110" value="&lt;b&gt;📄 Contexto Recuperado&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;«Pizza Margherita Sin Gluten:&lt;br&gt;base de maíz, tomate San&lt;br&gt;Marzano, mozzarella fresca,&lt;br&gt;albahaca. Precio: 14,50€.&lt;br&gt;Apta para celíacos.»&lt;/i&gt;&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=0.2;fillColor=#D5F5E3;strokeColor=#27AE60;shadow=1;fontSize=11;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="490" y="740" width="210" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="110e" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Top-K&lt;br&gt;resultados&lt;/font&gt;" style="rounded=1;strokeColor=#2471A3;strokeWidth=2;fontSize=9;" parent="1" source="100" target="110" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="&lt;b&gt;FASE 5: GENERACIÓN AUMENTADA&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="530" width="230" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="120" value="&lt;b&gt;3️⃣ Composición del&lt;br&gt;Prompt Enriquecido&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Se construye un prompt que incluye:&lt;br&gt;• &lt;b&gt;System Prompt&lt;/b&gt;: Eres un asistente&lt;br&gt;  amable del restaurante italiano...&lt;br&gt;• &lt;b&gt;Contexto recuperado&lt;/b&gt; (del vector DB)&lt;br&gt;• &lt;b&gt;Pregunta original&lt;/b&gt; del usuario&lt;br&gt;• &lt;b&gt;Historial&lt;/b&gt; de conversación&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7D3C98;fontColor=#FFFFFF;strokeColor=#6C3483;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="570" width="240" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="120e1" value="" style="rounded=1;strokeColor=#27AE60;strokeWidth=2;" parent="1" source="110" target="120" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="120e2" value="" style="rounded=1;strokeColor=#E74C3C;strokeWidth=1;dashed=1;" parent="1" source="30" target="120" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="130" value="&lt;b&gt;4️⃣ Modelo LLM&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;GPT-4o mini&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(OpenAI API)&lt;br&gt;&lt;br&gt;Genera una respuesta natural&lt;br&gt;y precisa basándose SOLO&lt;br&gt;en el contexto proporcionado.&lt;br&gt;Temperatura: 0.3 (respuestas&lt;br&gt;precisas y coherentes)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C0392B;fontColor=#FFFFFF;strokeColor=#922B21;shadow=1;fontSize=11;strokeWidth=3;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="790" width="240" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="130e" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Prompt&lt;br&gt;completo&lt;/font&gt;" style="rounded=1;strokeColor=#7D3C98;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;" parent="1" source="120" target="130" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="9b" value="&lt;b&gt;FASE 6: RESPUESTA&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#7F8C8D;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="1005" width="150" height="25" as="geometry"/>
+                </mxCell>
+                <mxCell id="140" value="&lt;b&gt;✅ Respuesta del Chatbot&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;«¡Sí! Tenemos la Pizza Margherita&lt;br&gt;Sin Gluten 🍕 Está hecha con base&lt;br&gt;de maíz, tomate San Marzano,&lt;br&gt;mozzarella fresca y albahaca.&lt;br&gt;Cuesta 14,50€ y es apta para&lt;br&gt;celíacos. ¿Te gustaría reservar&lt;br&gt;mesa para probarla?»&lt;/i&gt;&lt;/font&gt;" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;size=30;position=0.5;position2=1;base=20;fillColor=#D5F5E3;strokeColor=#27AE60;shadow=1;fontSize=11;rounded=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="1030" width="280" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="140e" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Respuesta&lt;br&gt;generada&lt;/font&gt;" style="rounded=1;strokeColor=#C0392B;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=9;" parent="1" source="130" target="140" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="145" value="&lt;font style=&quot;&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;📤 Envío al Canal&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237)); font-size: 10px;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;La respuesta se envía al&lt;br&gt;&lt;/font&gt;mismo canal por el que&lt;br&gt;entró la pregunta&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2C3E50;fontColor=#ECF0F1;strokeColor=#1B2631;shadow=1;fontSize=11;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="1020" width="180" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="145e" value="" style="rounded=1;strokeColor=#27AE60;strokeWidth=1;" parent="1" source="140" target="145" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="150" value="&lt;font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;💾 Historial de&lt;br&gt;Conversación&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;Redis&lt;/b&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt; (caché en memoria)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;Almacena el historial de&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;cada sesión de chat para&lt;br&gt;mantener el contexto&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#2C3E50;fontColor=#ECF0F1;strokeColor=#1B2631;shadow=1;fontSize=10;strokeWidth=1;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="380" width="160" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="150e" value="" style="rounded=1;strokeColor=#2C3E50;strokeWidth=1;dashed=1;" parent="1" source="40" target="150" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="150e2" value="" style="rounded=1;strokeColor=#2C3E50;strokeWidth=1;dashed=1;" parent="1" source="150" target="120" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="160" value="&lt;b&gt;🛡️ Guardrails&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;• Filtro de contenido inapropiado&lt;br&gt;• Solo responde sobre el restaurante&lt;br&gt;• Si no sabe, redirige a un humano&lt;br&gt;• Limitación de tokens por respuesta&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F39C12;fontColor=#FFFFFF;strokeColor=#D68910;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="870" width="240" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="160e" value="" style="rounded=1;strokeColor=#F39C12;strokeWidth=1;dashed=1;" parent="1" source="130" target="160" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="170" value="&lt;b&gt;👨‍💼 Panel de Administración&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;• Actualizar carta y precios&lt;br&gt;• Gestionar FAQs&lt;br&gt;• Ver analíticas de preguntas&lt;br&gt;• Entrenar con nuevos datos&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#117A65;fontColor=#FFFFFF;strokeColor=#0E6655;shadow=1;fontSize=11;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="340" width="210" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="170e1" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Actualiza&lt;br&gt;documentos&lt;/font&gt;" style="rounded=1;strokeColor=#117A65;strokeWidth=1;dashed=1;fontSize=9;" parent="1" source="170" target="80" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="170e2" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Gestiona&lt;br&gt;datos&lt;/font&gt;" style="rounded=1;strokeColor=#117A65;strokeWidth=1;dashed=1;fontSize=9;" parent="1" source="170" target="70" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="175" value="&lt;b&gt;👩‍🍳 Escalado a Humano&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Si el chatbot no puede&lt;br&gt;resolver la duda, transfiere&lt;br&gt;la conversación al personal&lt;br&gt;del restaurante&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E74C3C;fontColor=#FFFFFF;strokeColor=#C0392B;shadow=1;fontSize=11;strokeWidth=1;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="670" y="870" width="180" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="175e" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;No puede&lt;br&gt;responder&lt;/font&gt;" style="rounded=1;strokeColor=#E74C3C;strokeWidth=1;dashed=1;fontSize=9;" parent="1" source="160" target="175" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="200" value="&lt;b&gt;&lt;font style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;🛠️ STACK TECNOLÓGICO&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1B2631;fontColor=#F7DC6F;strokeColor=#F7DC6F;shadow=1;fontSize=13;strokeWidth=2;arcSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="510" width="250" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="201" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🐍 &lt;/font&gt;&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;Backend:&lt;/font&gt;&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; Python + FastAPI&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🔗 &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Orquestador:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; LangChain&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🧠 &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;LLM:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; GPT-4o mini (OpenAI API)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🔢 &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Embeddings:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; text-embedding-3-small&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🗄️ &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Vector DB:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; ChromaDB&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;💾 &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Caché:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; Redis&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;🌐 &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Frontend:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; Next.js (widget chat)&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt;☁️ &lt;/font&gt;&lt;b style=&quot;color: light-dark(rgb(255, 255, 255), rgb(237, 237, 237));&quot;&gt;Deploy:&lt;/b&gt;&lt;font style=&quot;color: rgb(255, 255, 255);&quot;&gt; Docker + Railway/Vercel&lt;/font&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2C3E50;fontColor=#ECF0F1;strokeColor=#1B2631;shadow=1;fontSize=10;strokeWidth=1;align=left;spacingLeft=10;" parent="1" vertex="1">
+                    <mxGeometry x="1140" y="560" width="250" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="201e" value="" style="strokeColor=#F7DC6F;strokeWidth=1;" parent="1" source="200" target="201" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="300" value="&lt;font style=&quot;font-size: 10px; color: #95A5A6;&quot;&gt;&lt;b&gt;FLUJO RAG:&lt;/b&gt; Pregunta → Embedding → Búsqueda vectorial → Contexto → Prompt + LLM → Respuesta&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=10;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="1170" width="520" height="25" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
